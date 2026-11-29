@@ -5,16 +5,16 @@
       "stars": 62
     },
     "Auto-Empirical-Research-Skills": {
-      "forks": 590,
-      "stars": 5189
+      "forks": 591,
+      "stars": 5197
     },
     "Auto-Research-Skills": {
       "forks": 20,
-      "stars": 272
+      "stars": 273
     },
     "Awesome-Journal-Skills": {
       "forks": 178,
-      "stars": 1467
+      "stars": 1474
     },
     "Paper-WorkFlow": {
       "forks": 7,
@@ -22,8 +22,8 @@
     },
     "StatsPAI": {
       "forks": 78,
-      "stars": 388,
-      "version": "1.46.7"
+      "stars": 389,
+      "version": "1.47.0"
     },
     "stata-code": {
       "forks": 9,
@@ -31,5 +31,5 @@
       "version": "0.19.0"
     }
   },
-  "total_stars": 7702
+  "total_stars": 7719
 }
