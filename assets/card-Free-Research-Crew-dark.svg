@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 190" width="490" height="190" role="img" aria-label="Auto-Research-Skills: 273 stars, 20 forks">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 190" width="490" height="190" role="img" aria-label="Free-Research-Crew: 273 stars, 20 forks">
 <defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#FF4FD8"/><stop offset="1" stop-color="#9D6BFF"/></linearGradient>
 <clipPath id="c"><rect x=".5" y=".5" width="489" height="189" rx="12"/></clipPath></defs>
 <rect x=".5" y=".5" width="489" height="189" rx="12" fill="#110B36" stroke="#2C2468"/>
 <rect width="4" height="190" fill="url(#a)" clip-path="url(#c)"/>
-<text x="24" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F3F0FF">Auto-Research-Skills</text>
+<text x="24" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F3F0FF">Free-Research-Crew</text>
 <rect x="363" y="28" width="107" height="24" rx="12" fill="#1A1349" stroke="#2C2468"/>
 <text x="416.4" y="44.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#FF4FD8" textLength="87.1" lengthAdjust="spacingAndGlyphs">idea to paper</text>
 <text x="24" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A7A1D4">A curated hub of autonomous-research skills and agents,</text><text x="24" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A7A1D4">from first idea to full paper.</text>

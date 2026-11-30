@@ -50,7 +50,7 @@ PROJECTS = [
         "Journal-specific skill packs for AER, QJE, Nature, Cell",
         "and more, from topic selection to referee replies.",
     ]),
-    ("Auto-Research-Skills", "skills", None, "idea to paper", [
+    ("Free-Research-Crew", "skills", None, "idea to paper", [
         "A curated hub of autonomous-research skills and agents,",
         "from first idea to full paper.",
     ]),
