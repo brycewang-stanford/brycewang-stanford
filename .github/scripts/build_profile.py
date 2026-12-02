@@ -30,51 +30,14 @@ OWNER = "brycewang-stanford"
 ASSETS = "assets"
 STATS_CACHE = os.path.join(ASSETS, "stats.json")
 
-# (repo, card kind, PyPI package or None, tag, description lines)
-PROJECTS = [
-    ("stata-code", "tool", "stata-code", None, [
-        "Agent-native Stata bridge. Run DiD, IV and RDD and build",
-        "publication-ready tables from Claude Code, Jupyter or",
-        "VS Code, then cross-check each estimate in StatsPAI.",
-    ]),
-    ("StatsPAI", "tool", "statspai", None, [
-        "Agent-native Python library for causal inference and",
-        "applied econometrics: one API, machine-readable schemas,",
-        "an MCP server, and R/Stata parity validation.",
-    ]),
-    ("statspai-book", "tool", None, "online book", [
-        "Causal Inference and Econometrics with Python: from OLS",
-        "to staggered DiD and double ML in one API. In progress,",
-        "free to read online.",
-    ]),
-    ("awesome-econometric-books-with-code", "tool", None, "12 textbooks", [
-        "Wooldridge, Mixtape, MHE, Hansen and eight more, redone in",
-        "Python with StatsPAI and checked against Stata 18",
-        "number by number.",
-    ]),
-    ("p-hacking-skills", "tool", "phack", None, [
-        "Measures how fast a coding agent can p-hack on known-zero",
-        "data. Every search leaves a verifiable ledger and an",
-        "honest p-value. For research and teaching.",
-    ]),
-    ("Auto-Empirical-Research-Skills", "skills", None, "23,000+ skills", [
-        "A curated collection of agent skills for reproducible",
-        "empirical research across 8 social science disciplines.",
-    ]),
-    ("Awesome-Journal-Skills", "skills", None, "200+ journals", [
-        "Journal-specific skill packs for AER, QJE, Nature, Cell",
-        "and more: what each journal expects on identification,",
-        "tables and referee responses.",
-    ]),
-    ("Free-Research-Crew", "skills", None, "you stay the PI", [
-        "A crew of RA agents that runs real experiments and data",
-        "models under your direction, on 6,000+ research skills.",
-    ]),
-    ("Paper-WorkFlow", "skills", None, "orchestrator", [
-        "Staged workflow for empirical papers: from research idea",
-        "to a draft with quality gates and a replication package.",
-    ]),
-]
+# The project list lives in ecosystem.json at the repo root: one source for these
+# cards and for any other page that lists the ecosystem.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "ecosystem.json"),
+          encoding="utf-8") as _f:
+    PROJECTS = [
+        (p["repo"], p["kind"], p.get("pypi"), p.get("tag"), p["description"])
+        for p in json.load(_f)["projects"]
+    ]
 
 # Callaway-Sant'Anna dynamic ATT on StatsPAI's bundled mpdta replica (StatsPAI 1.39.2).
 # (event time, att, ci_lower, ci_upper); event time -1 is the reference period.

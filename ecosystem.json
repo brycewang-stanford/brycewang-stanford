@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "note": "Single source for the public StatsPAI ecosystem listing. Public, usable repos only: no private repos, no planned projects. build_profile.py renders the profile cards from this file.",
+  "owner": "brycewang-stanford",
+  "projects": [
+    {
+      "repo": "stata-code",
+      "group": "tools-and-evidence",
+      "kind": "tool",
+      "pypi": "stata-code",
+      "tag": null,
+      "description": [
+        "Agent-native Stata bridge. Run DiD, IV and RDD and build",
+        "publication-ready tables from Claude Code, Jupyter or",
+        "VS Code, then cross-check each estimate in StatsPAI."
+      ],
+      "site": "https://pypi.org/project/stata-code/",
+      "license": "MIT"
+    },
+    {
+      "repo": "StatsPAI",
+      "group": "flagship",
+      "kind": "tool",
+      "pypi": "statspai",
+      "tag": null,
+      "description": [
+        "Agent-native Python library for causal inference and",
+        "applied econometrics: one API, machine-readable schemas,",
+        "an MCP server, and R/Stata parity validation."
+      ],
+      "site": "https://brycewang-stanford.github.io/StatsPAI/",
+      "license": "MIT"
+    },
+    {
+      "repo": "statspai-book",
+      "group": "tools-and-evidence",
+      "kind": "tool",
+      "pypi": null,
+      "tag": "online book",
+      "description": [
+        "Causal Inference and Econometrics with Python: from OLS",
+        "to staggered DiD and double ML in one API. In progress,",
+        "free to read online."
+      ],
+      "site": "https://brycewang-stanford.github.io/statspai-book/",
+      "license": "CC-BY-4.0 (text), MIT (code)"
+    },
+    {
+      "repo": "awesome-econometric-books-with-code",
+      "group": "tools-and-evidence",
+      "kind": "tool",
+      "pypi": null,
+      "tag": "12 textbooks",
+      "description": [
+        "Wooldridge, Mixtape, MHE, Hansen and eight more, redone in",
+        "Python with StatsPAI and checked against Stata 18",
+        "number by number."
+      ],
+      "license": "MIT"
+    },
+    {
+      "repo": "p-hacking-skills",
+      "group": "tools-and-evidence",
+      "kind": "tool",
+      "pypi": "phack",
+      "tag": null,
+      "description": [
+        "Measures how fast a coding agent can p-hack on known-zero",
+        "data. Every search leaves a verifiable ledger and an",
+        "honest p-value. For research and teaching."
+      ],
+      "site": "https://pypi.org/project/phack/",
+      "license": "MIT"
+    },
+    {
+      "repo": "Auto-Empirical-Research-Skills",
+      "group": "skills-and-workflows",
+      "kind": "skills",
+      "pypi": null,
+      "tag": "23,000+ skills",
+      "description": [
+        "A curated collection of agent skills for reproducible",
+        "empirical research across 8 social science disciplines."
+      ],
+      "site": "https://brycewang-stanford.github.io/Auto-Empirical-Research-Skills/docs/search.html"
+    },
+    {
+      "repo": "Awesome-Journal-Skills",
+      "group": "skills-and-workflows",
+      "kind": "skills",
+      "pypi": null,
+      "tag": "200+ journals",
+      "description": [
+        "Journal-specific skill packs for AER, QJE, Nature, Cell",
+        "and more: what each journal expects on identification,",
+        "tables and referee responses."
+      ]
+    },
+    {
+      "repo": "Free-Research-Crew",
+      "group": "skills-and-workflows",
+      "kind": "skills",
+      "pypi": null,
+      "tag": "you stay the PI",
+      "description": [
+        "A crew of RA agents that runs real experiments and data",
+        "models under your direction, on 6,000+ research skills."
+      ],
+      "site": "https://brycewang-stanford.github.io/Free-Research-Crew/site/",
+      "license": "CC0-1.0"
+    },
+    {
+      "repo": "Paper-WorkFlow",
+      "group": "skills-and-workflows",
+      "kind": "skills",
+      "pypi": null,
+      "tag": "orchestrator",
+      "description": [
+        "Staged workflow for empirical papers: from research idea",
+        "to a draft with quality gates and a replication package."
+      ]
+    }
+  ]
+}
