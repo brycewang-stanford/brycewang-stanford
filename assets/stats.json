@@ -1,12 +1,8 @@
 {
   "repos": {
-    "AER-Skills": {
-      "forks": 11,
-      "stars": 62
-    },
     "Auto-Empirical-Research-Skills": {
       "forks": 598,
-      "stars": 5376
+      "stars": 5380
     },
     "Awesome-Journal-Skills": {
       "forks": 177,
@@ -22,14 +18,27 @@
     },
     "StatsPAI": {
       "forks": 79,
-      "stars": 393,
+      "stars": 394,
       "version": "1.47.0"
     },
+    "awesome-econometric-books-with-code": {
+      "forks": 0,
+      "stars": 2
+    },
+    "p-hacking-skills": {
+      "forks": 3,
+      "stars": 10,
+      "version": "0.5.0"
+    },
     "stata-code": {
-      "forks": 9,
+      "forks": 10,
       "stars": 61,
       "version": "0.19.0"
+    },
+    "statspai-book": {
+      "forks": 0,
+      "stars": 1
     }
   },
-  "total_stars": 7948
+  "total_stars": 7954
 }

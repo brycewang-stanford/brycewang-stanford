@@ -35,32 +35,44 @@ PROJECTS = [
     ("stata-code", "tool", "stata-code", None, [
         "Agent-native Stata bridge. Run DiD, IV and RDD and build",
         "publication-ready tables from Claude Code, Jupyter or",
-        "VS Code, all on one result schema.",
+        "VS Code, then cross-check each estimate in StatsPAI.",
     ]),
     ("StatsPAI", "tool", "statspai", None, [
         "Agent-native Python library for causal inference and",
         "applied econometrics: one API, machine-readable schemas,",
         "an MCP server, and R/Stata parity validation.",
     ]),
+    ("statspai-book", "tool", None, "online book", [
+        "Causal Inference and Econometrics with Python: from OLS",
+        "to staggered DiD and double ML in one API. In progress,",
+        "free to read online.",
+    ]),
+    ("awesome-econometric-books-with-code", "tool", None, "12 textbooks", [
+        "Wooldridge, Mixtape, MHE, Hansen and eight more, redone in",
+        "Python with StatsPAI and checked against Stata 18",
+        "number by number.",
+    ]),
+    ("p-hacking-skills", "tool", "phack", None, [
+        "Measures how fast a coding agent can p-hack on known-zero",
+        "data. Every search leaves a verifiable ledger and an",
+        "honest p-value. For research and teaching.",
+    ]),
     ("Auto-Empirical-Research-Skills", "skills", None, "23,000+ skills", [
-        "A curated collection of agent skills for empirical",
-        "research across 8 social science disciplines.",
+        "A curated collection of agent skills for reproducible",
+        "empirical research across 8 social science disciplines.",
     ]),
     ("Awesome-Journal-Skills", "skills", None, "200+ journals", [
         "Journal-specific skill packs for AER, QJE, Nature, Cell",
-        "and more, from topic selection to referee replies.",
+        "and more: what each journal expects on identification,",
+        "tables and referee responses.",
     ]),
-    ("Free-Research-Crew", "skills", None, "idea to paper", [
-        "A curated hub of autonomous-research skills and agents,",
-        "from first idea to full paper.",
-    ]),
-    ("AER-Skills", "skills", None, "AER / AEJ", [
-        "Skill stack for publishing in the AER: identification-first",
-        "empirics, AEA-compliant replication, R&R rebuttals.",
+    ("Free-Research-Crew", "skills", None, "you stay the PI", [
+        "A crew of RA agents that runs real experiments and data",
+        "models under your direction, on 6,000+ research skills.",
     ]),
     ("Paper-WorkFlow", "skills", None, "orchestrator", [
-        "End-to-end meta-orchestrator that turns a research idea",
-        "into a submission-ready empirical paper.",
+        "Staged workflow for empirical papers: from research idea",
+        "to a draft with quality gates and a replication package.",
     ]),
 ]
 
@@ -304,7 +316,7 @@ def card(theme, repo, kind, tag, desc, s):
     accent, accent2 = (c["cyan"], c["vio"]) if kind == "tool" else (c["mag"], c["vio"])
     right = f"PyPI v{s['version']}" if "version" in s else tag
     rw = len(right) * 6.7 + 20
-    name_size = 20 if len(repo) <= 24 else 17.5
+    name_size = 20 if len(repo) <= 24 else 17.5 if len(repo) <= 30 else 16
     body = "".join(
         f'<text x="24" y="{84 + i * 20}" font-family="{SANS}" font-size="13.5" fill="{c["muted"]}">{escape(line)}</text>'
         for i, line in enumerate(desc)
