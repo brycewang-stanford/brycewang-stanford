@@ -50,9 +50,9 @@
       "group": "tools-and-evidence",
       "kind": "tool",
       "pypi": null,
-      "tag": "12 textbooks",
+      "tag": "49 textbooks",
       "description": [
-        "Wooldridge, Mixtape, MHE, Hansen and eight more, redone in",
+        "Wooldridge, Mixtape, MHE, Hansen and 45 more, redone in",
         "Python with StatsPAI and checked against Stata 18",
         "number by number."
       ],
