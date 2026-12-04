@@ -38,9 +38,9 @@
       "pypi": null,
       "tag": "online book",
       "description": [
-        "Causal Inference and Econometrics with Python: from OLS",
-        "to staggered DiD and double ML in one API. In progress,",
-        "free to read online."
+        "Causal Inference with AI Agents: empirical analysis",
+        "in Python with StatsPAI, run from Claude Code or Codex.",
+        "In progress, free to read online."
       ],
       "site": "https://brycewang-stanford.github.io/statspai-book/",
       "license": "CC-BY-4.0 (text), MIT (code)"
