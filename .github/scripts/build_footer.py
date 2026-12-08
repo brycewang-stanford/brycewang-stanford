@@ -24,7 +24,7 @@ SHORT = {
     "stata-code": "lets coding agents, Jupyter and VS Code drive Stata",
     "statspai-book": "Causal Inference with AI Agents, an online book in progress",
     "awesome-econometric-books-with-code": "econometrics textbooks redone in Python and checked against Stata, number by number",
-    "p-hacking-skills": "measures specification search by coding agents",
+    "p-hacking-lab": "measures specification search by coding agents",
     "Auto-Empirical-Research-Skills": "agent skills for empirical research",
     "Awesome-Journal-Skills": "journal-specific skill packs",
     "Free-Research-Crew": "a crew of RA agents, you stay the PI",

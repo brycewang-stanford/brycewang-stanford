@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 190" width="490" height="190" role="img" aria-label="p-hacking-skills: 10 stars, 3 forks">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 190" width="490" height="190" role="img" aria-label="p-hacking-lab: 10 stars, 3 forks">
 <defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#2EDBFF"/><stop offset="1" stop-color="#9D6BFF"/></linearGradient>
 <clipPath id="c"><rect x=".5" y=".5" width="489" height="189" rx="12"/></clipPath></defs>
 <rect x=".5" y=".5" width="489" height="189" rx="12" fill="#110B36" stroke="#2C2468"/>
 <rect width="4" height="190" fill="url(#a)" clip-path="url(#c)"/>
-<text x="24" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F3F0FF">p-hacking-skills</text>
+<text x="24" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F3F0FF">p-hacking-lab</text>
 <rect x="376" y="28" width="94" height="24" rx="12" fill="#1A1349" stroke="#2C2468"/>
 <text x="423.1" y="44.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#2EDBFF" textLength="73.7" lengthAdjust="spacingAndGlyphs">PyPI v0.5.1</text>
 <text x="24" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A7A1D4">Measures how fast a coding agent can p-hack on known-zero</text><text x="24" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A7A1D4">data. Every search leaves a verifiable ledger and an</text><text x="24" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A7A1D4">honest p-value. For research and teaching.</text>

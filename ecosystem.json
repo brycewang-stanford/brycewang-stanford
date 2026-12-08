@@ -59,7 +59,7 @@
       "license": "MIT"
     },
     {
-      "repo": "p-hacking-skills",
+      "repo": "p-hacking-lab",
       "group": "tools-and-evidence",
       "kind": "tool",
       "pypi": "phack",
