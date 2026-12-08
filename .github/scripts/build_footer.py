@@ -23,7 +23,7 @@ SHORT = {
     "StatsPAI": "causal inference and econometrics in Python, checked against R and Stata",
     "stata-code": "lets coding agents, Jupyter and VS Code drive Stata",
     "statspai-book": "Causal Inference with AI Agents, an online book in progress",
-    "awesome-econometric-books-with-code": "92 textbooks with code, 49 redone in Python and checked against Stata",
+    "awesome-econometric-books-with-code": "econometrics textbooks redone in Python and checked against Stata, number by number",
     "p-hacking-skills": "measures specification search by coding agents",
     "Auto-Empirical-Research-Skills": "agent skills for empirical research",
     "Awesome-Journal-Skills": "journal-specific skill packs",

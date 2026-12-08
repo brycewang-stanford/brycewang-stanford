@@ -50,10 +50,10 @@
       "group": "tools-and-evidence",
       "kind": "tool",
       "pypi": null,
-      "tag": "92 textbooks",
+      "tag": "vs Stata 18",
       "description": [
-        "92 textbooks with code. Wooldridge, Mixtape, MHE, Hansen",
-        "and 45 more redone in Python with StatsPAI and checked",
+        "Econometrics textbooks with code. Wooldridge, Mixtape, MHE,",
+        "Hansen and many more redone in Python with StatsPAI and checked",
         "against Stata 18 number by number."
       ],
       "license": "MIT"
