@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "Single source for the public StatsPAI ecosystem listing. Public, usable repos only: no private repos, no planned projects. build_profile.py renders the profile cards from this file.",
+  "note": "Single source for the public StatsPAI ecosystem listing. Public, usable repos only: no private repos, no planned projects. build_profile.py renders the profile README's project table from this file ('want' and 'line' are its first two columns).",
   "owner": "brycewang-stanford",
   "projects": [
     {
@@ -15,7 +15,9 @@
         "VS Code, then cross-check each estimate in StatsPAI."
       ],
       "site": "https://pypi.org/project/stata-code/",
-      "license": "MIT"
+      "license": "MIT",
+      "want": "Keep Stata and add an agent",
+      "line": "Drives Stata from Claude Code, Jupyter or VS Code, then reruns the estimate in StatsPAI to compare."
     },
     {
       "repo": "StatsPAI",
@@ -29,7 +31,9 @@
         "an MCP server, and R/Stata parity validation."
       ],
       "site": "https://brycewang-stanford.github.io/StatsPAI/",
-      "license": "MIT"
+      "license": "MIT",
+      "want": "Estimate a causal effect in Python",
+      "line": "One API for DiD, IV, RD, synthetic control and DML, with machine-readable schemas and an MCP server."
     },
     {
       "repo": "statspai-book",
@@ -43,7 +47,9 @@
         "In progress, free to read online."
       ],
       "site": "https://brycewang-stanford.github.io/statspai-book/",
-      "license": "CC-BY-4.0 (text), MIT (code)"
+      "license": "CC-BY-4.0 (text), MIT (code)",
+      "want": "Learn the methods",
+      "line": "*Causal Inference with AI Agents*, a free online book. In progress."
     },
     {
       "repo": "awesome-econometric-books-with-code",
@@ -56,7 +62,9 @@
         "Hansen and many more redone in Python with StatsPAI and checked",
         "against Stata 18 number by number."
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "want": "Check Python against Stata",
+      "line": "Econometrics textbooks redone in Python and compared with Stata 18 number by number."
     },
     {
       "repo": "p-hacking-lab",
@@ -70,7 +78,9 @@
         "honest p-value. For research and teaching."
       ],
       "site": "https://pypi.org/project/phack/",
-      "license": "MIT"
+      "license": "MIT",
+      "want": "See what a specification search costs",
+      "line": "Runs the search on known-zero data, keeps a ledger and reports an honest p-value."
     },
     {
       "repo": "Auto-Empirical-Research-Skills",
@@ -82,7 +92,9 @@
         "A curated collection of agent skills for reproducible",
         "empirical research across 8 social science disciplines."
       ],
-      "site": "https://brycewang-stanford.github.io/Auto-Empirical-Research-Skills/docs/search.html"
+      "site": "https://brycewang-stanford.github.io/Auto-Empirical-Research-Skills/docs/search.html",
+      "want": "Give an agent research skills",
+      "line": "23,000+ agent skills for empirical research across 8 social science disciplines."
     },
     {
       "repo": "Awesome-Journal-Skills",
@@ -94,7 +106,9 @@
         "Journal-specific skill packs for AER, QJE, Nature, Cell",
         "and more: what each journal expects on identification,",
         "tables and referee responses."
-      ]
+      ],
+      "want": "Write for a specific journal",
+      "line": "Skill packs on what 200+ journals expect for identification, tables and referee responses."
     },
     {
       "repo": "Free-Research-Crew",
@@ -107,7 +121,9 @@
         "models under your direction, on 6,000+ research skills."
       ],
       "site": "https://brycewang-stanford.github.io/Free-Research-Crew/site/",
-      "license": "CC0-1.0"
+      "license": "CC0-1.0",
+      "want": "Delegate to a crew of RA agents",
+      "line": "RA agents that run experiments and models under your direction. You stay the PI."
     },
     {
       "repo": "Paper-WorkFlow",
@@ -118,7 +134,9 @@
       "description": [
         "Staged workflow for empirical papers: from research idea",
         "to a draft with quality gates and a replication package."
-      ]
+      ],
+      "want": "Take an idea to a draft",
+      "line": "A staged workflow with quality gates that ends in a draft and a replication package."
     }
   ]
 }

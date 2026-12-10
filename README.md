@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Bryce Wang: agent-native infrastructure for empirical research. A terminal runs a Callaway-Sant'Anna event study with StatsPAI and the chart draws itself." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Bryce Wang: the layer between coding agents and empirical research. Figure 1: a terminal runs a Callaway-Sant'Anna event study with StatsPAI and the chart draws itself." width="100%"></picture>
 
 <p>
   <a href="https://github.com/brycewang-stanford/StatsPAI"><b>StatsPAI</b></a> &nbsp;·&nbsp;
@@ -13,10 +13,10 @@
 
 </div>
 
-I build the layer between coding agents and empirical research: estimators with machine-readable schemas, a bridge that lets agents drive Stata, and skill libraries that take an agent from raw data to a reproducible paper. Data Scientist at Stanford REAP and author of [StatsPAI](https://github.com/brycewang-stanford/StatsPAI).
+A coding agent can run a regression. Whether the number is right is a separate question. I build open tools that let an agent do empirical work and let a person check it: estimators with machine-readable schemas, a bridge that drives Stata, and a public record of what matches R and Stata and what does not. I am a Data Scientist at Stanford REAP and the author of [StatsPAI](https://github.com/brycewang-stanford/StatsPAI).
 
 <details>
-<summary>The chart in the banner is real output. Reproduce it.</summary>
+<summary>Figure 1 is real output. Reproduce it.</summary>
 
 <br>
 
@@ -32,33 +32,59 @@ sp.aggte(gt, type="dynamic").plot()
 
 </details>
 
-## Flagship
+## Start here
 
 <a href="https://github.com/brycewang-stanford/StatsPAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flagship-dark.svg"><img src="assets/flagship-light.svg" alt="StatsPAI: agent-native Python library for causal inference and applied econometrics" width="100%"></picture></a>
 
 ```bash
-pip install statspai
+pip install statspai                                       # the library
+/plugin marketplace add brycewang-stanford/statspai-plugin # in Claude Code: skill + MCP server
+/plugin install statspai@statspai
 ```
 
-StatsPAI estimators are checked against R and Stata on the same CSV bytes, module by module. The [evidence scorecard](https://brycewang-stanford.github.io/StatsPAI/scorecard/) reports what matches, what does not, and what has not been checked.
+## Evidence
 
-## Tools and evidence
+<a href="https://brycewang-stanford.github.io/StatsPAI/scorecard/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/evidence-dark.svg"><img src="assets/evidence-light.svg" alt="Table 1. Numbers you can check: estimators matched to an R, Stata or author reference, textbook numbers equal to Stata 18, and Track A modules run in Python, R and Stata. Exact counts are in the evidence scorecard." width="100%"></picture></a>
 
-<p align="center">
-  <a href="https://github.com/brycewang-stanford/stata-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-stata-code-dark.svg"><img src="assets/card-stata-code-light.svg" alt="stata-code: agent-native Stata bridge" width="49%"></picture></a>
-  <a href="https://github.com/brycewang-stanford/statspai-book"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-statspai-book-dark.svg"><img src="assets/card-statspai-book-light.svg" alt="statspai-book: Causal Inference with AI Agents, an online book" width="49%"></picture></a>
-  <a href="https://github.com/brycewang-stanford/awesome-econometric-books-with-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-awesome-econometric-books-with-code-dark.svg"><img src="assets/card-awesome-econometric-books-with-code-light.svg" alt="92 econometrics textbooks with code, 49 of them redone in Python with StatsPAI and checked against Stata" width="49%"></picture></a>
-  <a href="https://github.com/brycewang-stanford/p-hacking-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-p-hacking-lab-dark.svg"><img src="assets/card-p-hacking-lab-light.svg" alt="p-hacking-lab: measures specification search by coding agents, with a verifiable ledger" width="49%"></picture></a>
-</p>
+The numbers are read every day from the [evidence scorecard](https://brycewang-stanford.github.io/StatsPAI/scorecard/) of the current release and from the [textbook repository](https://github.com/brycewang-stanford/awesome-econometric-books-with-code). The scorecard also reports what does not match and what has not been checked.
 
-## Skills and workflows
+## Work
 
-<p align="center">
-  <a href="https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-Auto-Empirical-Research-Skills-dark.svg"><img src="assets/card-Auto-Empirical-Research-Skills-light.svg" alt="Auto-Empirical-Research-Skills: 23,000+ agent skills for empirical research" width="49%"></picture></a>
-  <a href="https://github.com/brycewang-stanford/Awesome-Journal-Skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-Awesome-Journal-Skills-dark.svg"><img src="assets/card-Awesome-Journal-Skills-light.svg" alt="Awesome-Journal-Skills: journal-specific skill packs" width="49%"></picture></a>
-  <a href="https://github.com/brycewang-stanford/Free-Research-Crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-Free-Research-Crew-dark.svg"><img src="assets/card-Free-Research-Crew-light.svg" alt="Free-Research-Crew: a crew of RA agents that works under you as PI" width="49%"></picture></a>
-  <a href="https://github.com/brycewang-stanford/Paper-WorkFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-Paper-WorkFlow-dark.svg"><img src="assets/card-Paper-WorkFlow-light.svg" alt="Paper-WorkFlow: staged workflow from research idea to a draft with a replication package" width="49%"></picture></a>
-</p>
+<!-- BEGIN work (generated by .github/scripts/build_profile.py from ecosystem.json) -->
+
+| If you want to | Start with | |
+|---|---|---|
+| Estimate a causal effect in Python | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)**<br>One API for DiD, IV, RD, synthetic control and DML, with machine-readable schemas and an MCP server. | `v1.50.1` · ★&nbsp;398 |
+| Keep Stata and add an agent | **[stata-code](https://github.com/brycewang-stanford/stata-code)**<br>Drives Stata from Claude Code, Jupyter or VS Code, then reruns the estimate in StatsPAI to compare. | `v0.19.0` |
+| Learn the methods | **[statspai-book](https://github.com/brycewang-stanford/statspai-book)**<br>*Causal Inference with AI Agents*, a free online book. In progress. | [read&nbsp;online](https://brycewang-stanford.github.io/statspai-book/) |
+| Check Python against Stata | **[awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code)**<br>Econometrics textbooks redone in Python and compared with Stata 18 number by number. | 19,138&nbsp;of&nbsp;19,757 match |
+| See what a specification search costs | **[p-hacking-lab](https://github.com/brycewang-stanford/p-hacking-lab)**<br>Runs the search on known-zero data, keeps a ledger and reports an honest p-value. | `v0.5.1` |
+| Give an agent research skills | **[Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills)**<br>23,000+ agent skills for empirical research across 8 social science disciplines. | ★&nbsp;5.5k |
+| Write for a specific journal | **[Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills)**<br>Skill packs on what 200+ journals expect for identification, tables and referee responses. | ★&nbsp;1.5k |
+| Delegate to a crew of RA agents | **[Free-Research-Crew](https://github.com/brycewang-stanford/Free-Research-Crew)**<br>RA agents that run experiments and models under your direction. You stay the PI. | ★&nbsp;280 |
+| Take an idea to a draft | **[Paper-WorkFlow](https://github.com/brycewang-stanford/Paper-WorkFlow)**<br>A staged workflow with quality gates that ends in a draft and a replication package. |  |
+
+<!-- END work -->
+
+<details>
+<summary>Cite StatsPAI</summary>
+
+<br>
+
+```bibtex
+@article{Wang2026StatsPAI,
+  title   = {StatsPAI: A Unified, Agent-Native Python Toolkit for Causal Inference and Applied Econometrics},
+  author  = {Wang, Biaoyue and Rozelle, Scott},
+  journal = {Journal of Open Source Software},
+  year    = {2026},
+  volume  = {11},
+  number  = {125},
+  pages   = {10604},
+  doi     = {10.21105/joss.10604}
+}
+```
+
+</details>
 
 <br>
 

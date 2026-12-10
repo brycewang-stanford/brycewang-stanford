@@ -15,7 +15,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Render profile SVGs with live star/fork/PyPI numbers
+      - name: Render profile SVGs and the README project table with live numbers
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/build_profile.py
@@ -24,7 +24,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets
+          git add assets README.md
           if git diff --cached --quiet; then
             echo "No changes."
           else
