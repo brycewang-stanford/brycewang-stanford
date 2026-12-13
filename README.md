@@ -54,10 +54,10 @@ The numbers are read every day from the [evidence scorecard](https://brycewang-s
 
 | If you want to | Start with | |
 |---|---|---|
-| Estimate a causal effect in Python | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)**<br>One API for DiD, IV, RD, synthetic control and DML, with machine-readable schemas and an MCP server. | `v1.51.0` · ★&nbsp;396 |
+| Estimate a causal effect in Python | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)**<br>One API for DiD, IV, RD, synthetic control and DML, with machine-readable schemas and an MCP server. | `v1.52.0` · ★&nbsp;396 |
 | Keep Stata and add an agent | **[stata-code](https://github.com/brycewang-stanford/stata-code)**<br>Drives Stata from Claude Code, Jupyter or VS Code, then reruns the estimate in StatsPAI to compare. | `v0.19.0` |
 | Learn the methods | **[statspai-book](https://github.com/brycewang-stanford/statspai-book)**<br>*Causal Inference with AI Agents*, a free online book. In progress. | [read&nbsp;online](https://brycewang-stanford.github.io/statspai-book/) |
-| Check Python against Stata | **[awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code)**<br>Econometrics textbooks redone in Python and compared with Stata 18 number by number. | 19,138&nbsp;of&nbsp;19,757 match |
+| Check Python against Stata | **[awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code)**<br>Econometrics textbooks redone in Python and compared with Stata 18 number by number. | 19,210&nbsp;of&nbsp;19,758 match |
 | See what a specification search costs | **[p-hacking-lab](https://github.com/brycewang-stanford/p-hacking-lab)**<br>Runs the search on known-zero data, keeps a ledger and reports an honest p-value. | `v0.5.1` |
 | Give an agent research skills | **[Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills)**<br>23,000+ agent skills for empirical research across 8 social science disciplines. | ★&nbsp;5.6k |
 | Write for a specific journal | **[Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills)**<br>Skill packs on what 200+ journals expect for identification, tables and referee responses. | ★&nbsp;1.6k |
