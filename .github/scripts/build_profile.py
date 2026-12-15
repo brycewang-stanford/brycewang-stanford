@@ -59,27 +59,28 @@ EVENT_STUDY = [
     (3, -0.027734, -0.055891, 0.000424),
 ]
 
-# Palette taken from the StatsPAI logo (Neon Glow, logo-2026): magenta -> violet -> cyan
-# on deep indigo. Light mode uses the logo's print accents, dark mode its neon ones.
+# Palette from the StatsPAI simple logo kit (2026-12): Ink #15161A, Klein blue #2340F5,
+# Paper #F3EFE6. The kit is flat and single-accent: Klein blue on light grounds, its light
+# blue #8FA0FF on dark ones (the kit reserves that tint for dark backgrounds).
 THEMES = {
     "dark": dict(
-        panel="#110B36", panel2="#1A1349", border="#2C2468", text="#F3F0FF",
-        muted="#A7A1D4", faint="#554D94", grid="#1C1650", term="#0B0727",
-        pre="#8F88C4", ground="#5F579A", dino="#D9D3FF",
-        mag="#FF4FD8", vio="#9D6BFF", cyan="#2EDBFF",
+        panel="#15161A", panel2="#1D1E24", border="#2E2F36", text="#F3EFE6",
+        muted="#A9A498", faint="#5B5953", grid="#212228", term="#0F1013",
+        pre="#7C786F", ground="#5B5953", dino="#F3EFE6", accent="#8FA0FF",
     ),
     "light": dict(
-        panel="#FFFFFF", panel2="#F7F4FF", border="#E3DCF7", text="#1A1050",
-        muted="#5C5785", faint="#B3ABD6", grid="#F0ECFB", term="#F8F6FF",
-        pre="#9690BF", ground="#A79FCC", dino="#1A1050",
-        mag="#D62FC0", vio="#7C3AED", cyan="#0AA5D8",
+        panel="#F3EFE6", panel2="#FBF9F4", border="#DCD5C6", text="#15161A",
+        muted="#5E5C57", faint="#B5AE9F", grid="#E7E1D4", term="#FBF9F4",
+        pre="#9A958A", ground="#A39D90", dino="#15161A", accent="#2340F5",
     ),
 }
 
-LOGO = os.path.join(ASSETS, "brand", "statspai-logo.svg")
-LOGO_NAVY = "rgb(10.196078%, 6.27451%, 31.372549%)"  # the "Stats" half of the wordmark
+BRAND = os.path.join(ASSETS, "brand")
+# Logo kit files: light grounds take "primary", dark grounds "reverse".
+LOCKUP = {"light": "statspai-lockup-primary.svg", "dark": "statspai-lockup-reverse.svg"}
+MARK = {"light": "statspai-mark-primary.svg", "dark": "statspai-mark-reverse.svg"}
 
-SERIF = "Georgia,'Times New Roman',Times,serif"
+SERIF = "'Noto Serif SC','Source Han Serif SC','Songti SC',Georgia,'Times New Roman',serif"
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 
@@ -260,7 +261,7 @@ def hero(theme, stats):
 
     marks = []
     for i, (e, a, l, u) in enumerate(EVENT_STUDY):
-        col = c["pre"] if e < 0 else c["cyan"]
+        col = c["pre"] if e < 0 else c["accent"]
         x = px(e)
         whisk = "" if e == -1 else (
             f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{py(u):.1f}" y2="{py(l):.1f}" stroke="{col}" stroke-width="2" '
@@ -274,9 +275,9 @@ def hero(theme, stats):
         css.append(f".pt{i}{{animation:pop .35s ease-out {typed + 0.25 + i * 0.14:.2f}s backwards}}")
 
     chips = [
-        (f"PyPI v{stats['repos']['StatsPAI']['version']}", c["cyan"]),
-        ("JOSS 2026", c["vio"]),
-        ("MCP server", c["mag"]),
+        (f"PyPI v{stats['repos']['StatsPAI']['version']}", c["accent"]),
+        ("JOSS 2026", c["accent"]),
+        ("MCP server", c["accent"]),
     ]
     chip_svg, cx = [], 48
     for label, col in chips:
@@ -297,7 +298,6 @@ def hero(theme, stats):
     @keyframes draw{{from{{stroke-dashoffset:1}}}}
     @keyframes pop{{from{{opacity:0;transform:scale(.3)}}}}
     @keyframes rise{{from{{opacity:0;transform:translateY(8px)}}}}
-    @keyframes drift{{from{{transform:translateX(-60px)}}to{{transform:translateX(60px)}}}}
     .cur{{animation:show .01s {typed:.2f}s backwards,blink 1.1s steps(1) {typed:.2f}s infinite}}
     .name{{animation:rise .7s ease-out .05s backwards}}
     .tag{{animation:rise .7s ease-out .2s backwards}}
@@ -305,7 +305,6 @@ def hero(theme, stats):
     .band{{animation:show .9s ease-out {typed + 1.1:.2f}s backwards}}
     .note{{animation:show .8s ease-out {typed + 1.5:.2f}s backwards}}
     .pt{{transform-box:fill-box;transform-origin:center}}
-    .glow{{animation:drift 9s ease-in-out infinite alternate}}
     {"".join(css)}
     {REDUCED_MOTION}"""
 
@@ -314,28 +313,23 @@ def hero(theme, stats):
 <desc id="d">A terminal runs a Callaway-Sant'Anna event study with StatsPAI and the resulting chart draws itself: flat pre-trends, then a negative effect after treatment.</desc>
 <style>{style}</style>
 <defs>
-  <linearGradient id="brand" x1="0" x2="1"><stop offset="0" stop-color="{c["mag"]}"/><stop offset=".5" stop-color="{c["vio"]}"/><stop offset="1" stop-color="{c["cyan"]}"/></linearGradient>
-  <radialGradient id="g1"><stop offset="0" stop-color="{c["mag"]}" stop-opacity="{.26 if theme == "dark" else .10}"/><stop offset="1" stop-color="{c["mag"]}" stop-opacity="0"/></radialGradient>
-  <radialGradient id="g2"><stop offset="0" stop-color="{c["cyan"]}" stop-opacity="{.22 if theme == "dark" else .10}"/><stop offset="1" stop-color="{c["cyan"]}" stop-opacity="0"/></radialGradient>
   <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="{c["grid"]}"/></pattern>
   <clipPath id="clip"><rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="16"/></clipPath>
 </defs>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="16" fill="{c["panel"]}" stroke="{c["border"]}"/>
 <g clip-path="url(#clip)">
   <rect width="{W}" height="{H}" fill="url(#dots)"/>
-  <ellipse cx="60" cy="20" rx="420" ry="260" fill="url(#g1)"/>
-  <ellipse class="glow" cx="900" cy="380" rx="420" ry="280" fill="url(#g2)"/>
-  <rect width="{W}" height="4" fill="url(#brand)"/>
 </g>
 
 <text x="48" y="62" font-family="{MONO}" font-size="13" fill="{c["muted"]}" letter-spacing="1.5">DATA SCIENTIST, STANFORD REAP  /  AUTHOR OF STATSPAI</text>
-<text class="name" x="46" y="128" font-family="{SANS}" font-size="62" font-weight="800" fill="{c["text"]}" letter-spacing="-1.5">Bryce Wang</text>
-<text class="tag" x="48" y="164" font-family="{SANS}" font-size="17.5" fill="{c["muted"]}">The layer between coding agents and <tspan fill="url(#brand)" font-weight="700">empirical research</tspan></text>
+<g class="name">{brand_svg(MARK[theme], 40, 80, 62, 62)}</g>
+<text class="name" x="114" y="128" font-family="{SERIF}" font-size="58" font-weight="900" fill="{c["text"]}" letter-spacing="-1.2">Bryce Wang</text>
+<text class="tag" x="48" y="164" font-family="{SANS}" font-size="17.5" fill="{c["muted"]}">The layer between coding agents and <tspan fill="{c["accent"]}" font-weight="700">empirical research</tspan></text>
 
 <rect x="48" y="192" width="430" height="140" rx="10" fill="{c["term"]}" stroke="{c["border"]}"/>
 <g font-family="{MONO}" font-size="13.5">
 {"".join(term)}
-<rect class="cur" x="{cur_x:.1f}" y="{cur_y}" width="8" height="17" fill="{c["mag"]}"/>
+<rect class="cur" x="{cur_x:.1f}" y="{cur_y}" width="8" height="17" fill="{c["accent"]}"/>
 </g>
 {"".join(chip_svg)}
 
@@ -344,12 +338,12 @@ def hero(theme, stats):
   <text x="{X1}" y="62" text-anchor="end">95% CI</text>
   {"".join(grid)}
   {ticks}
-  <line x1="{tx:.1f}" x2="{tx:.1f}" y1="{Y0 - 6}" y2="{Y1}" stroke="{c["mag"]}" stroke-width="1.5" stroke-dasharray="4 5"/>
-  <text x="{tx + 8:.1f}" y="{Y0 + 4}" fill="{c["mag"]}">treatment</text>
+  <line x1="{tx:.1f}" x2="{tx:.1f}" y1="{Y0 - 6}" y2="{Y1}" stroke="{c["accent"]}" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <text x="{tx + 8:.1f}" y="{Y0 + 4}" fill="{c["accent"]}">treatment</text>
   <text class="note" x="{X1}" y="{H - 26}" text-anchor="end" fill="{c["pre"]}"><tspan font-family="{SERIF}" font-size="12.5" font-weight="700" fill="{c["muted"]}">Figure 1.</tspan> Real output: Callaway-Sant'Anna on mpdta</text>
 </g>
-<polygon class="band" points="{band}" fill="{c["vio"]}" opacity=".16"/>
-<path class="es" d="{path}" pathLength="1" fill="none" stroke="{c["cyan"]}" stroke-width="2" stroke-linejoin="round" opacity=".6"/>
+<polygon class="band" points="{band}" fill="{c["accent"]}" opacity=".16"/>
+<path class="es" d="{path}" pathLength="1" fill="none" stroke="{c["accent"]}" stroke-width="2" stroke-linejoin="round" opacity=".6"/>
 {"".join(marks)}
 </svg>
 """
@@ -363,13 +357,13 @@ def evidence(theme, ev):
     W, H = 1000, 262
     L, R = 24, W - 24
     cols = [
-        ("ESTIMATORS", ev["matched"], ev["estimators"], c["vio"],
+        ("ESTIMATORS", ev["matched"], ev["estimators"], c["accent"],
          ["matched to an R, Stata or author reference",
           f"on the same data. {ev['bit_exact']:,} of them agree to 1e-6."]),
-        ("TEXTBOOK NUMBERS", ev["identical"], ev["compared"], c["cyan"],
+        ("TEXTBOOK NUMBERS", ev["identical"], ev["compared"], c["accent"],
          [f"from {ev['books']} econometrics textbooks, redone in",
           "Python and equal to Stata 18 within 1e-4."]),
-        ("TRACK A MODULES", ev["modules_stata"], ev["modules"], c["mag"],
+        ("TRACK A MODULES", ev["modules_stata"], ev["modules"], c["accent"],
          ["run on the same CSV bytes in Python, R",
           f"and Stata. All {ev['modules']} run in Python and R."]),
     ]
@@ -404,7 +398,7 @@ def evidence(theme, ev):
 <rect x="{L}" y="50" width="{R - L}" height="2" fill="{c["text"]}"/>
 {"".join(body)}
 <rect x="{L}" y="222" width="{R - L}" height="1" fill="{c["faint"]}"/>
-<circle cx="{L + 4}" cy="242" r="3.5" fill="{c["mag"]}"/>
+<circle cx="{L + 4}" cy="242" r="3.5" fill="{c["accent"]}"/>
 <text x="{L + 16}" y="246.5" font-family="{SANS}" font-size="13" fill="{c["muted"]}">{note}</text>
 <text x="{R}" y="246.5" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{c["faint"]}">sources: docs/scorecard.md, README_EN.md</text>
 </svg>
@@ -448,16 +442,19 @@ def write_readme(stats):
 
 # ---------------------------------------------------------------- flagship banner
 
-def logo(theme, x, y, height):
-    """The official StatsPAI logo (icon + outlined wordmark), nested at (x, y)."""
-    with open(LOGO, encoding="utf-8") as f:
+def brand_svg(name, x, y, width, height):
+    """Nest a logo kit SVG (kept verbatim: the kit says never recolour the mark) at (x, y)."""
+    with open(os.path.join(BRAND, name), encoding="utf-8") as f:
         src = f.read()
-    assert src.count(LOGO_NAVY) == 1, "logo wordmark colour changed; update LOGO_NAVY"
-    if theme == "dark":
-        src = src.replace(LOGO_NAVY, THEMES["dark"]["text"])
+    head = src[src.index("<svg"):src.index(">", src.index("<svg"))]
+    view = re.search(r'viewBox="([^"]+)"', head).group(1)
     inner = src[src.index(">", src.index("<svg")) + 1:src.rindex("</svg>")]
-    return (f'<svg x="{x}" y="{y}" width="{height * 4.2:.1f}" height="{height}" viewBox="0 0 420 100" '
-            f'overflow="visible">{inner}</svg>')
+    return f'<svg x="{x}" y="{y}" width="{width:.1f}" height="{height:.1f}" viewBox="{view}">{inner}</svg>'
+
+
+def logo(theme, x, y, height):
+    """The StatsPAI horizontal lockup (S mark + outlined wordmark), nested at (x, y)."""
+    return brand_svg(LOCKUP[theme], x, y, height * 1131 / 319, height)
 
 
 def flagship(theme, s):
@@ -471,8 +468,8 @@ def flagship(theme, s):
         x = X0 + i * step
         last = i == len(stages) - 1
         nodes.append(
-            f'<circle class="n n{i}" cx="{x:.1f}" cy="{Y}" r="{7 if last else 5}" fill="{c["cyan"] if last else c["panel"]}" '
-            f'stroke="{c["cyan"] if last else c["vio"]}" stroke-width="2"/>'
+            f'<circle class="n n{i}" cx="{x:.1f}" cy="{Y}" r="{7 if last else 5}" fill="{c["accent"] if last else c["panel"]}" '
+            f'stroke="{c["accent"] if last else c["accent"]}" stroke-width="2"/>'
             f'<text x="{x:.1f}" y="{Y + (30 if i % 2 == 0 else -18)}" text-anchor="middle" '
             f'fill="{c["text"] if last else c["muted"]}">{label}</text>'
         )
@@ -485,29 +482,20 @@ def flagship(theme, s):
     {REDUCED_MOTION}"""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="StatsPAI: agent-native Python library for causal inference and applied econometrics, {fmt(s['stars'])} stars, PyPI v{s['version']}">
 <style>{style}</style>
-<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="{c["mag"]}"/><stop offset=".5" stop-color="{c["vio"]}"/><stop offset="1" stop-color="{c["cyan"]}"/></linearGradient>
-<radialGradient id="gm"><stop offset="0" stop-color="{c["mag"]}" stop-opacity="{.24 if theme == "dark" else .08}"/><stop offset="1" stop-color="{c["mag"]}" stop-opacity="0"/></radialGradient>
-<radialGradient id="gc"><stop offset="0" stop-color="{c["cyan"]}" stop-opacity="{.20 if theme == "dark" else .08}"/><stop offset="1" stop-color="{c["cyan"]}" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14"/></clipPath></defs>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14" fill="{c["panel"]}" stroke="{c["border"]}"/>
-<g clip-path="url(#c)">
-  <ellipse cx="40" cy="0" rx="380" ry="200" fill="url(#gm)"/>
-  <ellipse cx="980" cy="{H}" rx="380" ry="200" fill="url(#gc)"/>
-  <rect width="{W}" height="4" fill="url(#b)"/>
-</g>
 <text x="40" y="40" font-family="{MONO}" font-size="12" fill="{c["muted"]}" letter-spacing="1.5">FLAGSHIP  /  OPEN SOURCE  /  JOSS 2026</text>
 {logo(theme, 30, 46, 72)}
 <text x="40" y="146" font-family="{SANS}" font-size="15.5" fill="{c["muted"]}">Agent-native causal inference and econometrics in Python.</text>
 <g font-family="{MONO}" font-size="12.5">
-  <path transform="translate(40,159)" d="{STAR}" fill="{c["mag"]}"/>
+  <path transform="translate(40,159)" d="{STAR}" fill="{c["accent"]}"/>
   <text x="62" y="172" font-weight="600" fill="{c["text"]}">{fmt(s["stars"])}</text>
   <path transform="translate(112,159)" d="{FORK}" fill="{c["muted"]}"/>
   <text x="134" y="172" fill="{c["muted"]}">{fmt(s["forks"])}</text>
-  <text x="182" y="172" fill="{c["cyan"]}">PyPI v{s["version"]}</text>
+  <text x="182" y="172" fill="{c["accent"]}">PyPI v{s["version"]}</text>
 </g>
 <line x1="{X0}" x2="{X1}" y1="{Y}" y2="{Y}" stroke="{c["faint"]}" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
 <g font-family="{MONO}" font-size="12">{"".join(nodes)}</g>
-<circle class="dot" cx="{X0}" cy="{Y}" r="4" fill="{c["mag"]}"/>
+<circle class="dot" cx="{X0}" cy="{Y}" r="4" fill="{c["accent"]}"/>
 <text x="{X1 + 8}" y="{H - 24}" text-anchor="end" font-family="{SANS}" font-size="13" fill="{c["muted"]}">One API, an MCP server, and estimates checked against R and Stata.</text>
 </svg>
 """
