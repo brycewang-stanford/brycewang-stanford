@@ -44,12 +44,12 @@
       "description": [
         "Causal Inference with AI Agents: empirical analysis",
         "in Python with StatsPAI, run from Claude Code or Codex.",
-        "In progress, free to read online."
+        "34 chapters in English and Chinese, free to read online."
       ],
       "site": "https://brycewang-stanford.github.io/statspai-book/",
       "license": "CC-BY-4.0 (text), MIT (code)",
       "want": "Learn the methods",
-      "line": "*Causal Inference with AI Agents*, a free online book. In progress."
+      "line": "*Causal Inference with AI Agents*, a free online book in English and Chinese. All 34 chapters are written."
     },
     {
       "repo": "awesome-econometric-books-with-code",

@@ -22,7 +22,7 @@ GROUPS = [
 SHORT = {
     "StatsPAI": "causal inference and econometrics in Python, checked against R and Stata",
     "stata-code": "lets coding agents, Jupyter and VS Code drive Stata",
-    "statspai-book": "Causal Inference with AI Agents, an online book in progress",
+    "statspai-book": "Causal Inference with AI Agents, a free online book in English and Chinese",
     "awesome-econometric-books-with-code": "econometrics textbooks redone in Python and checked against Stata, number by number",
     "p-hacking-lab": "measures specification search by coding agents",
     "Auto-Empirical-Research-Skills": "agent skills for empirical research",
