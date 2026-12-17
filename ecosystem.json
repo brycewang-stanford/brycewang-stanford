@@ -27,13 +27,13 @@
       "tag": null,
       "description": [
         "Agent-native Python library for causal inference and",
-        "applied econometrics: one API, machine-readable schemas,",
-        "an MCP server, and R/Stata parity validation."
+        "econometrics: one API and MCP server, study protocols",
+        "that make agent runs checkable, R/Stata parity grades."
       ],
       "site": "https://brycewang-stanford.github.io/StatsPAI/",
       "license": "MIT",
       "want": "Estimate a causal effect in Python",
-      "line": "One API for DiD, IV, RD, synthetic control and DML, with machine-readable schemas and an MCP server."
+      "line": "Agent-native: one API for DiD, IV, RD, synthetic control and DML, and study protocols that make an agent's run checkable."
     },
     {
       "repo": "statspai-book",
