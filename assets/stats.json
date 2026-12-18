@@ -1,6 +1,6 @@
 {
   "evidence": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "bit_exact": 574,
     "books": 99,
     "compared": 19758,
@@ -9,17 +9,17 @@
     "matched": 808,
     "modules": 91,
     "modules_stata": 87,
-    "scorecard_version": "1.56.0",
+    "scorecard_version": "1.56.1",
     "unverified": 39
   },
   "repos": {
     "Auto-Empirical-Research-Skills": {
-      "forks": 620,
-      "stars": 5626
+      "forks": 621,
+      "stars": 5633
     },
     "Awesome-Journal-Skills": {
-      "forks": 193,
-      "stars": 1583
+      "forks": 194,
+      "stars": 1589
     },
     "Free-Research-Crew": {
       "forks": 21,
@@ -27,12 +27,12 @@
     },
     "Paper-WorkFlow": {
       "forks": 6,
-      "stars": 61
+      "stars": 62
     },
     "StatsPAI": {
       "forks": 80,
-      "stars": 397,
-      "version": "1.56.0"
+      "stars": 398,
+      "version": "1.56.1"
     },
     "awesome-econometric-books-with-code": {
       "forks": 4,
@@ -53,5 +53,5 @@
       "stars": 3
     }
   },
-  "total_stars": 8351
+  "total_stars": 8367
 }
