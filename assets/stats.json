@@ -1,6 +1,6 @@
 {
   "evidence": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "bit_exact": 574,
     "books": 99,
     "compared": 19758,
@@ -15,11 +15,11 @@
   "repos": {
     "Auto-Empirical-Research-Skills": {
       "forks": 622,
-      "stars": 5641
+      "stars": 5650
     },
     "Awesome-Journal-Skills": {
       "forks": 194,
-      "stars": 1589
+      "stars": 1593
     },
     "Free-Research-Crew": {
       "forks": 20,
@@ -27,7 +27,7 @@
     },
     "Paper-WorkFlow": {
       "forks": 6,
-      "stars": 62
+      "stars": 63
     },
     "StatsPAI": {
       "forks": 80,
@@ -53,5 +53,5 @@
       "stars": 3
     }
   },
-  "total_stars": 8375
+  "total_stars": 8390
 }
