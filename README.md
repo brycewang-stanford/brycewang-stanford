@@ -55,10 +55,10 @@ The numbers are read every day from the [evidence scorecard](https://brycewang-s
 
 | If you want to | Start with | |
 |---|---|---|
-| Estimate a causal effect in Python | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)**<br>Agent-native: one API for DiD, IV, RD, synthetic control and DML, and study protocols that make an agent's run checkable. | `v1.61.0` · ★&nbsp;400 |
-| Keep Stata and add an agent | **[stata-code](https://github.com/brycewang-stanford/stata-code)**<br>Drives Stata from Claude Code, Jupyter or VS Code, then reruns the estimate in StatsPAI to compare. | `v0.19.2` |
+| Estimate a causal effect in Python | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)**<br>Agent-native: one API for DiD, IV, RD, synthetic control and DML, and study protocols that make an agent's run checkable. | `v1.63.0` · ★&nbsp;400 |
+| Keep Stata and add an agent | **[stata-code](https://github.com/brycewang-stanford/stata-code)**<br>Drives Stata from Claude Code, Jupyter or VS Code, then reruns the estimate in StatsPAI to compare. | `v0.19.3` |
 | Learn the methods | **[statspai-book](https://github.com/brycewang-stanford/statspai-book)**<br>*Causal Inference with AI Agents*, a free online book in English and Chinese. 35 chapters, with code in Python, Stata and R. | [read&nbsp;online](https://brycewang-stanford.github.io/statspai-book/) |
-| Check Python against Stata | **[awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code)**<br>Econometrics textbooks redone in Python and compared with Stata 18 number by number. | 19,210&nbsp;of&nbsp;19,758 match |
+| Check Python against Stata | **[awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code)**<br>Econometrics textbooks redone in Python and compared with Stata 18 number by number. | 19,353&nbsp;of&nbsp;19,780 match |
 | See what a specification search costs | **[p-hacking-lab](https://github.com/brycewang-stanford/p-hacking-lab)**<br>Runs the search on known-zero data, keeps a ledger and reports an honest p-value. | `v0.5.1` |
 | Give an agent research skills | **[Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills)**<br>23,000+ agent skills for empirical research across 8 social science disciplines. | ★&nbsp;5.7k |
 | Write for a specific journal | **[Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills)**<br>Skill packs on what 200+ journals expect for identification, tables and referee responses. | ★&nbsp;1.6k |

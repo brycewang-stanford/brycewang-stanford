@@ -3,9 +3,9 @@
     "as_of": "2026-12-21",
     "bit_exact": 574,
     "books": 99,
-    "compared": 19758,
+    "compared": 19780,
     "estimators": 1355,
-    "identical": 19210,
+    "identical": 19353,
     "matched": 808,
     "modules": 92,
     "modules_stata": 88,
@@ -14,12 +14,12 @@
   },
   "repos": {
     "Auto-Empirical-Research-Skills": {
-      "forks": 628,
-      "stars": 5690
+      "forks": 629,
+      "stars": 5693
     },
     "Awesome-Journal-Skills": {
-      "forks": 195,
-      "stars": 1606
+      "forks": 196,
+      "stars": 1610
     },
     "Free-Research-Crew": {
       "forks": 21,
@@ -32,7 +32,7 @@
     "StatsPAI": {
       "forks": 81,
       "stars": 400,
-      "version": "1.61.0"
+      "version": "1.63.0"
     },
     "awesome-econometric-books-with-code": {
       "forks": 4,
@@ -46,12 +46,12 @@
     "stata-code": {
       "forks": 12,
       "stars": 68,
-      "version": "0.19.2"
+      "version": "0.19.3"
     },
     "statspai-book": {
       "forks": 0,
       "stars": 3
     }
   },
-  "total_stars": 8452
+  "total_stars": 8460
 }
