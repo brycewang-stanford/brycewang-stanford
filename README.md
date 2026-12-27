@@ -55,7 +55,7 @@ The numbers are read every day from the [evidence scorecard](https://brycewang-s
 
 | If you want to | Start with | |
 |---|---|---|
-| Estimate a causal effect in Python | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)**<br>Agent-native: one API for DiD, IV, RD, synthetic control and DML, and study protocols that make an agent's run checkable. | `v1.64.0` · ★&nbsp;400 |
+| Estimate a causal effect in Python | **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)**<br>Agent-native: one API for DiD, IV, RD, synthetic control and DML, and study protocols that make an agent's run checkable. | `v1.66.0` · ★&nbsp;400 |
 | Keep Stata and add an agent | **[stata-code](https://github.com/brycewang-stanford/stata-code)**<br>Drives Stata from Claude Code, Jupyter or VS Code, then reruns the estimate in StatsPAI to compare. | `v0.19.3` |
 | Learn the methods | **[statspai-book](https://github.com/brycewang-stanford/statspai-book)**<br>*Causal Inference with AI Agents*, a free online book in English and Chinese. 35 chapters, with code in Python, Stata and R. | [read&nbsp;online](https://brycewang-stanford.github.io/statspai-book/) |
 | Check Python against Stata | **[awesome-econometric-books-with-code](https://github.com/brycewang-stanford/awesome-econometric-books-with-code)**<br>Econometrics textbooks redone in Python and compared with Stata 18 number by number. | 19,530&nbsp;of&nbsp;19,785 match |

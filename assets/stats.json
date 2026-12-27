@@ -15,11 +15,11 @@
   "repos": {
     "Auto-Empirical-Research-Skills": {
       "forks": 631,
-      "stars": 5697
+      "stars": 5704
     },
     "Awesome-Journal-Skills": {
       "forks": 198,
-      "stars": 1612
+      "stars": 1615
     },
     "Free-Research-Crew": {
       "forks": 21,
@@ -30,12 +30,12 @@
       "stars": 65
     },
     "StatsPAI": {
-      "forks": 83,
+      "forks": 84,
       "stars": 400,
-      "version": "1.64.0"
+      "version": "1.66.0"
     },
     "awesome-econometric-books-with-code": {
-      "forks": 5,
+      "forks": 6,
       "stars": 16
     },
     "p-hacking-lab": {
@@ -53,5 +53,5 @@
       "stars": 3
     }
   },
-  "total_stars": 8469
+  "total_stars": 8480
 }
