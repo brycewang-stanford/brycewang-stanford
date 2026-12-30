@@ -14,12 +14,12 @@
   },
   "repos": {
     "Auto-Empirical-Research-Skills": {
-      "forks": 633,
-      "stars": 5722
+      "forks": 634,
+      "stars": 5732
     },
     "Awesome-Journal-Skills": {
       "forks": 204,
-      "stars": 1664
+      "stars": 1670
     },
     "Free-Research-Crew": {
       "forks": 21,
@@ -27,7 +27,7 @@
     },
     "Paper-WorkFlow": {
       "forks": 8,
-      "stars": 65
+      "stars": 66
     },
     "StatsPAI": {
       "forks": 84,
@@ -53,5 +53,5 @@
       "stars": 3
     }
   },
-  "total_stars": 8555
+  "total_stars": 8572
 }
