@@ -14,25 +14,25 @@
   },
   "repos": {
     "Auto-Empirical-Research-Skills": {
-      "forks": 634,
-      "stars": 5732
+      "forks": 636,
+      "stars": 5742
     },
     "Awesome-Journal-Skills": {
       "forks": 204,
-      "stars": 1670
+      "stars": 1671
     },
     "Free-Research-Crew": {
       "forks": 21,
-      "stars": 286
+      "stars": 287
     },
     "Paper-WorkFlow": {
       "forks": 8,
-      "stars": 66
+      "stars": 67
     },
     "StatsPAI": {
       "forks": 84,
-      "stars": 400,
-      "version": "1.67.0"
+      "stars": 399,
+      "version": "1.69.0"
     },
     "awesome-econometric-books-with-code": {
       "forks": 6,
@@ -44,8 +44,8 @@
       "version": "0.5.1"
     },
     "stata-code": {
-      "forks": 13,
-      "stars": 69,
+      "forks": 14,
+      "stars": 68,
       "version": "0.19.3"
     },
     "statspai-book": {
@@ -53,5 +53,5 @@
       "stars": 3
     }
   },
-  "total_stars": 8572
+  "total_stars": 8584
 }
